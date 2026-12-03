@@ -1,8 +1,9 @@
+import './App.css'
+import Navbar from './components/Navbar'
+
 function App() {
   return (
-    <main>
-      <h1>Robinson Technology</h1>
-    </main>
+    <Navbar />
   )
 }
 
